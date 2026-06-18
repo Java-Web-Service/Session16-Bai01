@@ -1,0 +1,13 @@
+package com.bai01ss16;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class Bai01Ss16ApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
